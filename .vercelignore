@@ -1,0 +1,9 @@
+source-images
+
+# Development-only experience artifacts
+review/
+docs/
+components-preview.html
+tests/
+EXPERIENCE-HANDOFF.md
+QUOTE-RELIABILITY-HANDOFF.md
