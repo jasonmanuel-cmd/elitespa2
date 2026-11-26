@@ -48,6 +48,7 @@ export function home(content = shop) {
     </div></section>
     <section class="study section" id="work" aria-labelledby="study-title"><div class="container">${workmanship(content.pair)}</div></section>
     ${content.review ? `<section class="container shop-review"><p class="folio">Customer review</p><blockquote>${esc(content.review.text)}</blockquote><cite>${esc(content.review.author)} · <a href="${esc(content.review.url)}">Google review</a></cite></section>` : ""}
+    <div class="container shop-promo"><button type="button" data-open-quote aria-label="Request a detailing quote from Elite Auto Spa"><img src="/assets/images/brand/promo.webp" alt="" loading="lazy" width="1097" height="234"></button></div>
     <section id="service-area" class="visit"><div class="container visit-layout"><div><p class="folio">03 / Contact the shop</p><h2>Bring us your questions.</h2><p>Based in <a href="/locations/boerne-tx.html">Boerne</a>, serving <a href="/locations/san-antonio-tx.html">Greater San Antonio</a>. Ask about mobile detailing at your address.</p></div>
     <div><button class="btn btn--primary" type="button" data-open-quote>Request a quote ${arrow}</button><a class="shop-phone" href="tel:${SITE.phoneHref}">${SITE.phone}</a><small>We’ll confirm scope and timing with you.</small></div></div></section>
   </main>`;

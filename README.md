@@ -26,6 +26,8 @@ The static server is for browsing the pages, not delivering quote email. Use `pn
 
 The old phone hero put several buttons and location badges over the car. The revised cover gives the car its own frame and puts the primary action on solid graphite. The mobile action bar appears after the cover scrolls away. The service guide separates impact protection, correction, easier washing and heat rejection; the other services have direct links.
 
+The supplied EAS identity uses obsidian black, metallic silver, signature red and snow white. Optimized artwork in `assets/images/brand/` supplies the wing logo, round footer badge and clickable quote banner. The vehicle configurator is deferred.
+
 Current images are illustrations. There is no published customer comparison, rating or testimonial. Configure only material the shop has cleared:
 
 - `poster` and optional `video`: site-relative asset paths for an approved still and compressed MP4. The hero defaults to a 32 KB still. Phones, data saver and reduced motion use the still; on a suitable desktop the clip can play muted with a pause control.

@@ -33,6 +33,9 @@ const server = http.createServer((req, res) => {
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(base);
   const tintLink = '#services a[href="/services/window-tint.html"]';
+  await page.locator('.shop-promo button').click();
+  assert.equal(await page.locator('[data-quote-modal]').getAttribute('aria-hidden'), 'false');
+  await page.keyboard.press('Escape');
   assert.equal(await page.locator('[data-tint-studio], a[href="#tint-studio"]').count(), 0);
   for (const viewport of [{ width: 320, height: 640 }, { width: 390, height: 844 }, { width: 768, height: 1024 }, { width: 812, height: 375 }, { width: 1440, height: 1000 }, { width: 2560, height: 1440 }]) {
     await page.setViewportSize(viewport);

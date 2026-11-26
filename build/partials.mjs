@@ -61,7 +61,7 @@ export function head({
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0a0b0d" />
+  <meta name="theme-color" content="#0a0a0a" />
 
   <title>${title}</title>
   <meta name="description" content="${description}" />
@@ -80,7 +80,7 @@ export function head({
   <meta name="twitter:description" content="${ogDescription || description}" />
   <meta name="twitter:image" content="${abs(ogImage)}" />
 
-  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/icons/badge-48.png" type="image/png" />
   <link rel="manifest" href="/site.webmanifest" />
 
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/barlow-condensed-700.woff2" crossorigin />
@@ -106,7 +106,7 @@ export const header = `<body>
   <header class="site-header" data-header>
     <div class="container">
       <a class="brand" href="/" aria-label="Elite Auto Spa home">
-        <img class="brand__mark" src="/assets/images/elite-logo.jpg" alt="" aria-hidden="true" width="40" height="40" />
+        <img class="brand__mark" src="/assets/images/brand/wing-logo.webp" alt="" width="82" height="40" />
         <span class="brand__name">
           Elite Auto Spa
           <small>Boerne &middot; San Antonio</small>
@@ -172,7 +172,7 @@ export const footer = `  <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-col footer-brand">
         <a class="brand" href="/" aria-label="Elite Auto Spa home">
-          <img class="brand__mark" src="/assets/images/elite-logo.jpg" alt="" aria-hidden="true" width="44" height="44" />
+          <img class="brand__mark" src="/assets/images/brand/badge.webp" alt="" width="64" height="64" />
           <span class="brand__name">Elite Auto Spa<small>Restyling Showroom</small></span>
         </a>
           <p>Premium automotive restyling &mdash; paint protection film, ceramic coatings, window tint, wraps, detailing, and restoration.</p>

@@ -22,10 +22,10 @@
   "design": {
     "colorMode": "dark",
     "colors": {
-      "background": "#0a0b0d",
-      "surface": "#1b1e24",
-      "accent": "#2f8fff",
-      "text": "#f4f6fa"
+      "background": "#0a0a0a",
+      "surface": "#202020",
+      "accent": "#d32f2f",
+      "text": "#ffffff"
     },
     "typography": {
       "display": "Barlow Condensed",
@@ -53,6 +53,10 @@
     ]
   },
   "decisions": [
+    {
+      "date": "2026-11-26",
+      "decision": "Use the supplied EAS wing mark in the masthead, round badge in the footer and browser icon, and original promotional artwork as a quote entry. Obsidian #0A0A0A, metallic silver #C0C0C0, signature red #D32F2F and snow white #FFFFFF supersede the blue accent."
+    },
     {
       "date": "2026-11-25",
       "decision": "Shop-manual editorial layout: still-first vehicle cover, Inter controls, a light service guide organized by the problem, and a single light sweep. Do not present illustrations as client work."
